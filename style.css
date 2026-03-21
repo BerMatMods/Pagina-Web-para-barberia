@@ -110,17 +110,17 @@
     /* Categorías de servicios */
     .srv-cats{display:grid;grid-template-columns:1fr 1fr;gap:3px}
     .srv-cat{background:var(--dim);padding:28px 32px}
-    .srv-cat-title{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.45em;color:var(--mid);margin-bottom:16px;display:flex;align-items:center;gap:16px}
+    .srv-cat-title{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.45em;color:#bbb;margin-bottom:16px;display:flex;align-items:center;gap:16px}
     .srv-cat-title::after{content:'';flex:1;height:1px;background:rgba(255,255,255,.08)}
     .srv-list{display:flex;flex-direction:column;gap:0}
     .srv-item{display:flex;justify-content:space-between;align-items:baseline;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.05);cursor:none}
     .srv-item:last-child{border-bottom:none}
     .srv-item:hover .srv-item-name{color:var(--white)}
     .srv-item-name{font-family:'Libre Baskerville',serif;font-size:14px;color:rgba(255,255,255,.8);transition:color .2s}
-    .srv-item-sub{font-size:10px;font-style:italic;color:var(--mid);margin-top:2px}
+    .srv-item-sub{font-size:10px;font-style:italic;color:#aaa;margin-top:2px}
     .srv-item-price{font-family:'Bebas Neue',sans-serif;font-size:14px;letter-spacing:.1em;color:var(--white);flex-shrink:0;margin-left:20px}
     .srv-note{margin-top:20px;padding:16px 20px;background:rgba(255,255,255,.03);border-left:2px solid rgba(255,255,255,.1)}
-    .srv-note-text{font-size:12px;font-style:italic;color:var(--mid);line-height:1.5}
+    .srv-note-text{font-size:12px;font-style:italic;color:#aaa;line-height:1.5}
 
     /* POLÍTICA */
     #politica{padding:80px 64px;background:#0a0a0a}
@@ -296,15 +296,15 @@
     .ft-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
     .ft-logo{height:56px;width:auto;display:block}
     .ft-links{display:flex;gap:36px}
-    .ft-links a{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.35em;color:rgba(255,255,255,.45);text-decoration:none;transition:color .3s;text-transform:uppercase}
+    .ft-links a{font-family:'Bebas Neue',sans-serif;font-size:11px;letter-spacing:.35em;color:rgba(255,255,255,.75);text-decoration:none;transition:color .3s;text-transform:uppercase}
     .ft-links a:hover{color:var(--white)}
     .ft-social{display:flex;gap:20px;align-items:center}
     .ft-social-link{color:rgba(255,255,255,.35);transition:color .3s;display:flex}
     .ft-social-link:hover{color:var(--white)}
     .ft-social-link svg{width:20px;height:20px}
     .ft-bottom{display:flex;align-items:center;justify-content:center;padding-top:24px;border-top:1px solid rgba(255,255,255,.06)}
-    .ft-copy{font-family:'Bebas Neue',sans-serif;font-size:9px;letter-spacing:.3em;color:rgba(255,255,255,.25)}
-    .ft-tuki{text-decoration:none;color:rgba(255,255,255,.5);letter-spacing:.3em;transition:color .3s}
+    .ft-copy{font-family:'Bebas Neue',sans-serif;font-size:9px;letter-spacing:.3em;color:rgba(255,255,255,.6)}
+    .ft-tuki{text-decoration:none;color:rgba(255,255,255,.75);letter-spacing:.3em;transition:color .3s}
     .ft-tuki:hover{color:var(--white)}
     .ft-tuki-code{color:#a855f7}
 

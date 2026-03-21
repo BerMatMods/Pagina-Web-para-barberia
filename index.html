@@ -4,10 +4,16 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Katana Barber</title>
+  <link rel="icon" href="logo.jpg" type="image/jpeg"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="preload" href="local.png" as="image" fetchpriority="high"/>
   <link rel="stylesheet" href="style.css"/>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'"/>
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet"/></noscript>
+  <link rel="preload" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'"/>
+  <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/></noscript>
 </head>
 <body>
 <div id="scroll-progress"></div>
@@ -15,7 +21,7 @@
 <div id="cur-ring"></div>
 
 <nav>
-  <a href="#" class="nav-logo"><img src="logoBlanco.png" alt="Katana Barber" class="nav-logo-img"/></a>
+  <a href="#" class="nav-logo"><img src="logoBlanco.png" alt="Katana Barber" class="nav-logo-img" width="214" height="80"/></a>
   <ul class="nav-links">
     <li><a href="#servicios">Servicios</a></li>
     <li><a href="#barberos">Equipo</a></li>
@@ -39,6 +45,7 @@
   </ul>
 </div>
 
+<main>
 <!-- HERO -->
 <section id="hero">
   <div class="h-left">
@@ -178,7 +185,7 @@
     </div>
     <div class="barb-grid">
       <div class="barb-card rv-l rv-d1">
-        <img class="barb-img" src="yamila.png" alt="Yamila Jadra"/>
+        <img class="barb-img" src="yamila.png" alt="Yamila Jadra" loading="lazy" width="400" height="600"/>
         <div class="barb-info">
           <div class="barb-name">Yamila Jadra</div>
           <a href="https://www.instagram.com/katana_barber_" target="_blank" class="barb-ig">
@@ -193,7 +200,7 @@
         </div>
       </div>
       <div class="barb-card rv rv-d2">
-        <img class="barb-img" src="paler.png" alt="Paler Stefania"/>
+        <img class="barb-img" src="paler.png" alt="Paler Stefania" loading="lazy" width="400" height="600"/>
         <div class="barb-info">
           <div class="barb-name">Paler Stefania</div>
           <a href="https://www.instagram.com/palermo.barber_/" target="_blank" class="barb-ig">
@@ -207,7 +214,7 @@
         </div>
       </div>
       <div class="barb-card rv-r rv-d3">
-        <img class="barb-img" src="daniel.png" alt="Daniel"/>
+        <img class="barb-img" src="daniel.png" alt="Daniel" loading="lazy" width="400" height="600"/>
         <div class="barb-info">
           <div class="barb-name">Daniel</div>
           <div class="barb-tags">
@@ -231,13 +238,13 @@
     <div class="trab-carousel">
       <div class="swiper trab-swiper">
         <div class="swiper-wrapper">
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_18_470946128_973737694614571_7418219139091195965_n.png" alt="Corte Katana Barber"/></div>
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_22_502719647_30785573501033434_5213995713505924172_n.png" alt="Corte Katana Barber"/></div>
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_23_502230978_753635513760464_637795746242918629_n.png" alt="Corte Katana Barber"/></div>
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_25_504075032_3662080470761649_3508051299593537733_n.png" alt="Corte Katana Barber"/></div>
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_26_496146586_718767483826744_2257489485750056354_n.png" alt="Corte Katana Barber"/></div>
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_31_504093302_3881315675463646_5198974206577082286_n.png" alt="Corte Katana Barber"/></div>
-          <div class="swiper-slide trab-slide"><img src="cortes/imgi_52_495839342_18064601126095860_3763518885355734105_n.jpg" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_18_470946128_973737694614571_7418219139091195965_n.png" alt="Corte Katana Barber" loading="lazy" width="304" height="380"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_22_502719647_30785573501033434_5213995713505924172_n.png" alt="Corte Katana Barber" loading="lazy" width="260" height="380"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_23_502230978_753635513760464_637795746242918629_n.png" alt="Corte Katana Barber" loading="lazy" width="260" height="380"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_25_504075032_3662080470761649_3508051299593537733_n.png" alt="Corte Katana Barber" loading="lazy" width="260" height="380"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_26_496146586_718767483826744_2257489485750056354_n.png" alt="Corte Katana Barber" loading="lazy" width="260" height="380"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_31_504093302_3881315675463646_5198974206577082286_n.png" alt="Corte Katana Barber" loading="lazy" width="260" height="380"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_52_495839342_18064601126095860_3763518885355734105_n.jpg" alt="Corte Katana Barber" loading="lazy" width="304" height="380"/></div>
         </div>
       </div>
     </div>
@@ -410,20 +417,22 @@
         </div>
       </div>
       <div class="ubi-map rv-r rv-d3">
-        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.2!2d-58.4372!3d-34.5972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca9d1b5a5b0f%3A0x0!2sBillinghurst+1265%2C+Buenos+Aires!5e0!3m2!1ses!2sar!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.2!2d-58.4372!3d-34.5972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca9d1b5a5b0f%3A0x0!2sBillinghurst+1265%2C+Buenos+Aires!5e0!3m2!1ses!2sar!4v1" title="Ubicación Katana Barber — Billinghurst 1265, Villa Crespo" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
         <div class="ubi-map-overlay"></div>
       </div>
     </div>
   </div>
 </section>
 
-<a href="https://wa.me/5491173660031" class="wa-float" target="_blank">
+</main>
+
+<a href="https://wa.me/5491173660031" class="wa-float" target="_blank" aria-label="Contactar por WhatsApp" rel="noopener noreferrer">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
 </a>
 
 <footer>
   <div class="ft-top">
-    <a href="#hero"><img src="logoBlanco.png" alt="Katana Barber" class="ft-logo"/></a>
+    <a href="#hero"><img src="logoBlanco.png" alt="Katana Barber" class="ft-logo" width="150" height="56" loading="lazy"/></a>
     <div class="ft-links">
       <a href="#servicios">Servicios</a>
       <a href="#barberos">Equipo</a>
@@ -451,7 +460,7 @@
   </div>
 </footer>
 
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js" defer></script>
+<script src="script.js" defer></script>
 </body>
 </html>
