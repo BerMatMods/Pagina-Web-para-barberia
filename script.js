@@ -309,7 +309,7 @@ function confirmarWA(){
   const nombre=document.getElementById('cf-nombre').value||'—';
   const tel=document.getElementById('cf-tel').value||'—';
   const txt=`¡Hola Katana Barber! Quiero reservar un turno:\n\n👤 Barbero: ${state.barber||'—'}\n✂️ Servicio: ${state.service||'—'} (${state.price||''})\n📅 Fecha: ${state.date||'—'}\n⏰ Hora: ${state.time||'—'}\n\nMis datos:\nNombre: ${nombre}\nTeléfono: ${tel}\n\nConfirmo que leí la política de turnos (tolerancia 10 min, cancelación con 3hs de anticipación).`;
-  window.open('https://wa.me/5491173660031?text='+encodeURIComponent(txt),'_blank');
+  window.open('https://wa.me/5491173666031?text='+encodeURIComponent(txt),'_blank');
 }
 
 // Cargar foto del local en el hero
