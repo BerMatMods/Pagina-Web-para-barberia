@@ -16,3 +16,8 @@ $RECYCLE.BIN/
 
 # Logs
 *.log
+
+# Node
+node_modules/
+package.json
+package-lock.json

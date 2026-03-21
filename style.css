@@ -57,7 +57,7 @@
     .btn-w:hover{transform:translateY(-3px);opacity:.88}
     .btn-g{padding:14px 38px;font-family:'Bebas Neue',sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;background:transparent;color:var(--white);border:1px solid rgba(255,255,255,.28);text-decoration:none;cursor:none;transition:border-color .3s,transform .2s;display:inline-block}
     .btn-g:hover{border-color:var(--white);transform:translateY(-3px)}
-    .h-right{position:relative;overflow:hidden;background:url('local.png') center/cover no-repeat;filter:grayscale(30%) contrast(1.1);opacity:0;animation:fI 1.4s .4s forwards}
+    .h-right{position:relative;overflow:hidden;background:url('local.webp') center/cover no-repeat;filter:grayscale(30%) contrast(1.1);opacity:0;animation:fI 1.4s .4s forwards}
     .h-photo{width:100%;height:100%;object-fit:cover;object-position:center;filter:grayscale(30%) contrast(1.1);opacity:0;animation:fI 1.4s .4s forwards}
     .h-photo-overlay{position:absolute;inset:0;background:linear-gradient(to right, rgba(0,0,0,0.3) 0%, transparent 50%)}
     .h-slash{position:absolute;top:0;bottom:0;left:calc(50% - 28px);width:56px;background:var(--black);clip-path:polygon(42% 0%,100% 0%,58% 100%,0% 100%);z-index:3}
@@ -321,7 +321,7 @@
       .hamburger{display:inline-block}
 
       /* HERO */
-      #hero{grid-template-columns:1fr;min-height:100svh;background:url('local.png') center/cover no-repeat;position:relative}
+      #hero{grid-template-columns:1fr;min-height:100svh;background:url('local.webp') center/cover no-repeat;position:relative}
       #hero::before{content:'';position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.72) 0%,rgba(0,0,0,.45) 60%,rgba(0,0,0,.75) 100%);z-index:1}
       .h-left{padding:110px 20px 56px;position:relative;z-index:2;background:transparent}
       .h-right,.h-slash,.h-vert,.h-scroll{display:none}

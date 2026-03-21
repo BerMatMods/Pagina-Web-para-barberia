@@ -1,13 +1,16 @@
 
-// CURSOR
+// CURSOR (desktop only)
+const isMobileDevice = window.matchMedia('(hover:none)').matches;
 const cur=document.getElementById('cur'),ring=document.getElementById('cur-ring');
-let mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
-(function anim(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cur.style.left=mx+'px';cur.style.top=my+'px';ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(anim);})();
-document.querySelectorAll('a,button,.pick-barb,.pick-srv,.date-btn,.time-btn,.srv-item,.barb-card').forEach(el=>{
-  el.addEventListener('mouseenter',()=>{cur.style.width='16px';cur.style.height='16px';ring.style.width='52px';ring.style.height='52px';});
-  el.addEventListener('mouseleave',()=>{cur.style.width='8px';cur.style.height='8px';ring.style.width='32px';ring.style.height='32px';});
-});
+if(!isMobileDevice){
+  let mx=0,my=0,rx=0,ry=0;
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
+  (function anim(){rx+=(mx-rx)*.12;ry+=(my-ry)*.12;cur.style.left=mx+'px';cur.style.top=my+'px';ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(anim);})();
+  document.querySelectorAll('a,button,.pick-barb,.pick-srv,.date-btn,.time-btn,.srv-item,.barb-card').forEach(el=>{
+    el.addEventListener('mouseenter',()=>{cur.style.width='16px';cur.style.height='16px';ring.style.width='52px';ring.style.height='52px';});
+    el.addEventListener('mouseleave',()=>{cur.style.width='8px';cur.style.height='8px';ring.style.width='32px';ring.style.height='32px';});
+  });
+}
 
 // HAMBURGER MENU
 const navHamburger=document.getElementById('navHamburger');
@@ -52,9 +55,8 @@ function updateLogo(){
     const r = s.getBoundingClientRect();
     return r.top <= 100 && r.bottom > 100;
   });
-  navLogoImg.src = isLight ? 'logoNegro.png' : 'logoBlanco.png';
+  navLogoImg.src = isLight ? 'logoNegro.webp' : 'logoBlanco.webp';
 }
-window.addEventListener('scroll', updateLogo, {passive:true});
 updateLogo();
 
 // ACTIVE NAV LINK
@@ -74,7 +76,6 @@ function updateActiveNav(){
     a.classList.toggle('nav-active', a.getAttribute('href') === '#'+active);
   });
 }
-window.addEventListener('scroll', updateActiveNav, {passive:true});
 updateActiveNav();
 
 // SCROLL REVEAL
@@ -85,20 +86,30 @@ document.querySelectorAll('.rv,.rv-l,.rv-r,.rv-scale,.rv-clip').forEach(el=>obs.
 
 // SCROLL PROGRESS BAR
 const scrollBar=document.getElementById('scroll-progress');
-function updateProgress(){
-  const max=document.documentElement.scrollHeight-window.innerHeight;
-  scrollBar.style.width=(window.scrollY/max*100)+'%';
-}
-window.addEventListener('scroll',updateProgress,{passive:true});
-
-// HERO PARALLAX
 const hRight=document.querySelector('.h-right');
-function updateParallax(){
-  if(window.scrollY<window.innerHeight){
-    hRight.style.backgroundPositionY=(50+window.scrollY*.025)+'%';
+
+// Single rAF-throttled scroll handler
+let _scrollTicking=false;
+function onScroll(){
+  if(!_scrollTicking){
+    requestAnimationFrame(()=>{
+      // progress bar
+      const max=document.documentElement.scrollHeight-window.innerHeight;
+      scrollBar.style.width=(window.scrollY/max*100)+'%';
+      // parallax (desktop only, skip on mobile for perf)
+      if(!isMobileDevice && window.scrollY<window.innerHeight){
+        hRight.style.backgroundPositionY=(50+window.scrollY*.025)+'%';
+      }
+      // logo swap
+      updateLogo();
+      // active nav
+      updateActiveNav();
+      _scrollTicking=false;
+    });
+    _scrollTicking=true;
   }
 }
-window.addEventListener('scroll',updateParallax,{passive:true});
+window.addEventListener('scroll',onScroll,{passive:true});
 
 // BOOKING STATE
 const state={barber:'',service:'',price:'',dur:'',date:'',time:''};
