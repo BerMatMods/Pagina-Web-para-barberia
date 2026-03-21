@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Katana Barber</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Bebas+Neue&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+</head>
+<body>
+<div id="scroll-progress"></div>
+<div id="cur"></div>
+<div id="cur-ring"></div>
+
+<nav>
+  <a href="#" class="nav-logo"><img src="logoBlanco.png" alt="Katana Barber" class="nav-logo-img"/></a>
+  <ul class="nav-links">
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#barberos">Equipo</a></li>
+    <li><a href="#trabajos">Galería</a></li>
+    <li><a href="#reserva">Reservar</a></li>
+    <li><a href="#ubicacion">Ubicación</a></li>
+  </ul>
+  <button class="hamburger hamburger--elastic" id="navHamburger" type="button" aria-label="Menú" aria-expanded="false">
+    <span class="hamburger-box"><span class="hamburger-inner"></span></span>
+  </button>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="mob-drawer" id="mobDrawer">
+  <ul class="mob-links">
+    <li><a href="#servicios" class="mob-link">Servicios</a></li>
+    <li><a href="#barberos" class="mob-link">Equipo</a></li>
+    <li><a href="#trabajos" class="mob-link">Galería</a></li>
+    <li><a href="#reserva" class="mob-link">Reservar</a></li>
+    <li><a href="#ubicacion" class="mob-link">Ubicación</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="h-left">
+    <p class="h-eyebrow">Billinghurst 1265 · Buenos Aires</p>
+    <h1 class="h-title">Katana<span>Barber</span></h1>
+    <div class="h-social">
+      <a href="https://www.instagram.com/katana_barber_" target="_blank" class="h-social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
+        <span>@katana_barber_</span>
+      </a>
+      <a href="https://www.tiktok.com/@katana.barber2" target="_blank" class="h-social-link" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.17 8.17 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+        <span>@katana.barber2</span>
+      </a>
+      <a href="https://www.facebook.com/p/Katana-Barber-Shop-100093000054906/" target="_blank" class="h-social-link" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.269h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+        <span>Katana Barber Shop</span>
+      </a>
+    </div>
+    <div class="h-cta">
+      <a href="#reserva" class="btn-w">Reservar turno</a>
+      <a href="#servicios" class="btn-g">Ver servicios</a>
+    </div>
+  </div>
+  <div class="h-right">
+    <div class="h-photo-overlay"></div>
+  </div>
+  <div class="h-slash"></div>
+  <div class="h-vert">@katana_barber_ · Buenos Aires · Billinghurst 1265</div>
+  <div class="h-scroll"><div class="s-line"></div><span class="s-txt">Scroll</span></div>
+</section>
+
+<div class="mq-wrap">
+  <div class="mq-track">
+    <span class="mq-item">Katana Barber</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Billinghurst 1265</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Cortes · Colores · Arte</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Yamila Jadra</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Paler Stefania</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Daniel</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Katana Barber</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Billinghurst 1265</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Cortes · Colores · Arte</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Yamila Jadra</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Paler Stefania</span><span class="mq-dot">✦</span>
+    <span class="mq-item">Daniel</span><span class="mq-dot">✦</span>
+  </div>
+</div>
+
+<!-- SERVICIOS -->
+<section id="servicios">
+  <div class="sec-wrap">
+    <div class="srv-top rv">
+      <span class="sec-lbl">— 01 / Servicios</span>
+      <h2 class="sec-h">Servicios<br/>&amp; Precios</h2>
+      <p class="srv-intro">Todos los precios tienen un <strong>15% OFF pagando en efectivo</strong>. El Corte VIP incluye tratamiento facial en 3 pasos: exfoliante de durazno, mascarilla negra y mascarilla de barro.</p>
+    </div>
+
+    <div class="srv-cats">
+      <!-- Servicios clásicos -->
+      <div class="srv-cat rv-l rv-d2">
+        <div class="srv-cat-title">Servicios Clásicos</div>
+        <div class="srv-list">
+          <div class="srv-item">
+            <div><div class="srv-item-name">Corte</div></div>
+            <div class="srv-item-price">$23.000</div>
+          </div>
+          <div class="srv-item">
+            <div><div class="srv-item-name">Corte + Cejas</div></div>
+            <div class="srv-item-price">$26.000</div>
+          </div>
+          <div class="srv-item">
+            <div><div class="srv-item-name">Corte + Barba</div></div>
+            <div class="srv-item-price">$28.000</div>
+          </div>
+          <div class="srv-item">
+            <div><div class="srv-item-name">Cejas</div></div>
+            <div class="srv-item-price">$8.000</div>
+          </div>
+          <div class="srv-item">
+            <div><div class="srv-item-name">Barba</div></div>
+            <div class="srv-item-price">$15.000</div>
+          </div>
+          <div class="srv-item">
+            <div><div class="srv-item-name">Línea</div></div>
+            <div class="srv-item-price">$10.000</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Servicios VIP -->
+      <div class="srv-cat rv-r rv-d2">
+        <div class="srv-cat-title">Servicios VIP ✦</div>
+        <div class="srv-list">
+          <div class="srv-item">
+            <div>
+              <div class="srv-item-name">Corte VIP</div>
+              <div class="srv-item-sub">Incluye mascarilla negra + hidratación</div>
+            </div>
+            <div class="srv-item-price">$30.000</div>
+          </div>
+          <div class="srv-item">
+            <div>
+              <div class="srv-item-name">Corte + Cejas VIP</div>
+              <div class="srv-item-sub">Incluye mascarilla negra + hidratación</div>
+            </div>
+            <div class="srv-item-price">$33.000</div>
+          </div>
+          <div class="srv-item">
+            <div>
+              <div class="srv-item-name">Corte + Barba VIP</div>
+              <div class="srv-item-sub">Incluye mascarilla + hidratación</div>
+            </div>
+            <div class="srv-item-price">$35.000</div>
+          </div>
+        </div>
+
+        <div class="srv-note rv">
+          <p class="srv-note-text">"El Corte VIP es un servicio completo. Incluye un tratamiento facial en 3 pasos: exfoliante de durazno que limpia y previene pelos encarnados, mascarilla negra que limpia poros y puntos negros, y mascarilla de barro que absorbe grasa y deja la piel fresca."</p>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:12px;padding:20px 28px;background:rgba(255,255,255,.04);border-left:2px solid rgba(255,255,255,.1)" class="rv">
+      <p style="font-family:'Bebas Neue',sans-serif;font-size:10px;letter-spacing:.4em;color:var(--mid)">15% OFF PAGANDO EN EFECTIVO · CONSULTÁ COLORACIONES Y CAMBIOS DE IMAGEN</p>
+    </div>
+  </div>
+</section>
+
+<!-- POLÍTICA DE TURNOS -->
+<!-- BARBEROS -->
+<section id="barberos">
+  <div class="sec-wrap">
+    <div class="rv">
+      <span class="sec-lbl" style="color:var(--mid)">— 02 / Equipo</span>
+      <h2 class="sec-h dark">Nuestros<br/>Barberos</h2>
+    </div>
+    <div class="barb-grid">
+      <div class="barb-card rv-l rv-d1">
+        <img class="barb-img" src="yamila.png" alt="Yamila Jadra"/>
+        <div class="barb-info">
+          <div class="barb-name">Yamila Jadra</div>
+          <a href="https://www.instagram.com/katana_barber_" target="_blank" class="barb-ig">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
+            @katana_barber_
+          </a>
+          <div class="barb-tags">
+            <span class="barb-tag">Coloración</span>
+            <span class="barb-tag">Corte</span>
+            <span class="barb-tag">Arte</span>
+          </div>
+        </div>
+      </div>
+      <div class="barb-card rv rv-d2">
+        <img class="barb-img" src="paler.png" alt="Paler Stefania"/>
+        <div class="barb-info">
+          <div class="barb-name">Paler Stefania</div>
+          <a href="https://www.instagram.com/palermo.barber_/" target="_blank" class="barb-ig">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
+            @palermo.barber_
+          </a>
+          <div class="barb-tags">
+            <span class="barb-tag">Cortes</span>
+            <span class="barb-tag">Coloración</span>
+          </div>
+        </div>
+      </div>
+      <div class="barb-card rv-r rv-d3">
+        <img class="barb-img" src="daniel.png" alt="Daniel"/>
+        <div class="barb-info">
+          <div class="barb-name">Daniel</div>
+          <div class="barb-tags">
+            <span class="barb-tag">Corte</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRABAJOS -->
+<section id="trabajos">
+  <div class="trab-inner">
+    <div class="trab-text rv">
+      <span class="sec-lbl">— 02.5 / Galería</span>
+      <h2 class="sec-h">Nuestro<br/>Trabajo</h2>
+      <p class="trab-desc">Cada corte es una obra. Swipeá para ver algunos de nuestros trabajos.</p>
+      <a href="https://www.instagram.com/katana_barber_" target="_blank" class="btn-w trab-btn">Ver más en Instagram</a>
+    </div>
+    <div class="trab-carousel">
+      <div class="swiper trab-swiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_18_470946128_973737694614571_7418219139091195965_n.png" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_22_502719647_30785573501033434_5213995713505924172_n.png" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_23_502230978_753635513760464_637795746242918629_n.png" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_25_504075032_3662080470761649_3508051299593537733_n.png" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_26_496146586_718767483826744_2257489485750056354_n.png" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_31_504093302_3881315675463646_5198974206577082286_n.png" alt="Corte Katana Barber"/></div>
+          <div class="swiper-slide trab-slide"><img src="cortes/imgi_52_495839342_18064601126095860_3763518885355734105_n.jpg" alt="Corte Katana Barber"/></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVA -->
+<section id="reserva">
+  <div class="sec-wrap">
+    <div class="res-top rv">
+      <div>
+        <span class="sec-lbl" style="color:var(--mid)">— 03 / Reservas</span>
+        <h2 class="sec-h dark">Reservá tu<br/>Turno</h2>
+        <p class="res-desc">Elegí tu barbero, el servicio y el horario. Confirmamos la reserva por WhatsApp. Recordá: tolerancia máxima de 10 min.</p>
+        <p class="res-note">* Los precios pueden variar. 15% OFF en efectivo</p>
+      </div>
+      <div class="res-steps">
+        <div class="res-step"><span class="res-step-n">01</span><span class="res-step-txt">Elegí tu barbero</span></div>
+        <div class="res-step"><span class="res-step-n">02</span><span class="res-step-txt">Seleccioná el servicio</span></div>
+        <div class="res-step"><span class="res-step-n">03</span><span class="res-step-txt">Elegí fecha y hora</span></div>
+        <div class="res-step"><span class="res-step-n">04</span><span class="res-step-txt">Confirmá tus datos</span></div>
+      </div>
+    </div>
+
+    <div class="booking rv">
+      <div class="step-nav">
+        <div class="step-tab active" data-step="1"><span class="step-tab-num">01</span>Barbero</div>
+        <div class="step-tab" data-step="2"><span class="step-tab-num">02</span>Servicio</div>
+        <div class="step-tab" data-step="3"><span class="step-tab-num">03</span>Fecha &amp; Hora</div>
+        <div class="step-tab" data-step="4"><span class="step-tab-num">04</span>Confirmar</div>
+      </div>
+
+      <div class="step-panels">
+        <!-- STEP 1 -->
+        <div class="step-panel active" id="sp1">
+          <div class="pick-grid">
+            <div class="pick-barb" data-barber="Yamila Jadra">
+              <div class="pb-name">Yamila Jadra</div>
+              <div class="pb-role">Fundadora · Senior</div>
+              <div class="pb-avail">Mar — Sáb · 10:30 a 20:00</div>
+            </div>
+            <div class="pick-barb" data-barber="Paler Stefania">
+              <div class="pb-name">Paler Stefania</div>
+              <div class="pb-role">Barbera</div>
+              <div class="pb-avail">Mar — Sáb · 10:30 a 20:00</div>
+            </div>
+            <div class="pick-barb" data-barber="Daniel">
+              <div class="pb-name">Daniel</div>
+              <div class="pb-role">Barbero</div>
+              <div class="pb-avail">Mar — Sáb · 10:30 a 20:00</div>
+            </div>
+          </div>
+          <div class="step-actions"><span></span><button class="btn-next" onclick="nextStep(2)">Siguiente →</button></div>
+        </div>
+
+        <!-- STEP 2 -->
+        <div class="step-panel" id="sp2">
+          <div class="pick-srv-list">
+            <div class="pick-srv" data-service="Corte" data-price="$23.000" data-dur="30-40 min">
+              <div><div class="ps-name">Corte</div></div>
+              <span class="ps-dur">30-40 min</span>
+              <span class="ps-price">$23.000</span>
+            </div>
+            <div class="pick-srv" data-service="Corte + Cejas" data-price="$26.000" data-dur="40-50 min">
+              <div><div class="ps-name">Corte + Cejas</div></div>
+              <span class="ps-dur">40-50 min</span>
+              <span class="ps-price">$26.000</span>
+            </div>
+            <div class="pick-srv" data-service="Corte + Barba" data-price="$28.000" data-dur="45-55 min">
+              <div><div class="ps-name">Corte + Barba</div></div>
+              <span class="ps-dur">45-55 min</span>
+              <span class="ps-price">$28.000</span>
+            </div>
+            <div class="pick-srv" data-service="Cejas" data-price="$8.000" data-dur="15-20 min">
+              <div><div class="ps-name">Cejas</div></div>
+              <span class="ps-dur">15-20 min</span>
+              <span class="ps-price">$8.000</span>
+            </div>
+            <div class="pick-srv" data-service="Barba" data-price="$15.000" data-dur="20-30 min">
+              <div><div class="ps-name">Barba</div></div>
+              <span class="ps-dur">20-30 min</span>
+              <span class="ps-price">$15.000</span>
+            </div>
+            <div class="pick-srv" data-service="Corte VIP" data-price="$30.000" data-dur="50-60 min">
+              <div><div class="ps-name">Corte VIP ✦</div><div class="ps-sub">Mascarilla negra + hidratación</div></div>
+              <span class="ps-dur">50-60 min</span>
+              <span class="ps-price">$30.000</span>
+            </div>
+            <div class="pick-srv" data-service="Corte + Barba VIP" data-price="$35.000" data-dur="60-70 min">
+              <div><div class="ps-name">Corte + Barba VIP ✦</div><div class="ps-sub">Mascarilla + hidratación</div></div>
+              <span class="ps-dur">60-70 min</span>
+              <span class="ps-price">$35.000</span>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button class="btn-back" onclick="nextStep(1)">← Volver</button>
+            <button class="btn-next" onclick="nextStep(3)">Siguiente →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 -->
+        <div class="step-panel" id="sp3">
+          <div class="dt-grid">
+            <div>
+              <div class="dt-col-label">Fecha</div>
+              <div class="date-scroll" id="dateScroll"></div>
+            </div>
+            <div>
+              <div class="dt-col-label">Horario disponible</div>
+              <div class="time-grid" id="timeGrid"></div>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button class="btn-back" onclick="nextStep(2)">← Volver</button>
+            <button class="btn-next" onclick="nextStep(4)">Siguiente →</button>
+          </div>
+        </div>
+
+        <!-- STEP 4 -->
+        <div class="step-panel" id="sp4">
+          <div class="confirm-wrap">
+            <div class="conf-box"><div class="conf-lbl">Barbero</div><div class="conf-val" id="cf-barber">—</div></div>
+            <div class="conf-box"><div class="conf-lbl">Servicio</div><div class="conf-val" id="cf-service">—</div><div class="conf-val-sub" id="cf-price">—</div></div>
+            <div class="conf-box"><div class="conf-lbl">Fecha</div><div class="conf-val" id="cf-date">—</div></div>
+            <div class="conf-box"><div class="conf-lbl">Hora</div><div class="conf-val" id="cf-time">—</div></div>
+            <div class="conf-form">
+              <div class="cf-row">
+                <div><label class="cf-l">Nombre</label><input class="cf-i" id="cf-nombre" type="text" placeholder="Tu nombre"/></div>
+                <div><label class="cf-l">Teléfono</label><input class="cf-i" id="cf-tel" type="tel" placeholder="11 1234-5678"/></div>
+              </div>
+              <p class="cf-note">Al confirmar se abre WhatsApp con el resumen de tu reserva para validación.</p>
+            </div>
+          </div>
+          <div class="step-actions">
+            <button class="btn-back" onclick="nextStep(3)">← Volver</button>
+            <button class="btn-confirm" onclick="confirmarWA()">Confirmar por WhatsApp →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- UBICACION -->
+<section id="ubicacion">
+  <div class="sec-wrap">
+    <div class="rv">
+      <span class="sec-lbl">— 04 / Dónde estamos</span>
+      <h2 class="sec-h">Ubicación</h2>
+    </div>
+    <div class="ubi-grid">
+      <div class="ubi-info rv-l rv-d2">
+        <div>
+          <span class="sec-lbl" style="color:var(--mid)">Dirección</span>
+          <div class="ubi-address">Billinghurst<br/>1265</div>
+          <div class="ubi-details">
+            <div class="ubi-row"><span class="ubi-icon">↗</span><div><div class="ubi-key">Barrio</div><div class="ubi-val">Villa Crespo, CABA</div></div></div>
+            <div class="ubi-row"><span class="ubi-icon">↗</span><div><div class="ubi-key">WhatsApp</div><div class="ubi-val"><a href="https://wa.me/5491173660031" target="_blank">+54 9 11 7366-6031</a></div></div></div>
+            <div class="ubi-row"><span class="ubi-icon">↗</span><div><div class="ubi-key">Instagram</div><div class="ubi-val"><a href="https://instagram.com/katana_barber_" target="_blank">@katana_barber_</a></div></div></div>
+          </div>
+        </div>
+        <div class="ubi-hours">
+          <div class="ubi-hours-title">Horarios de atención</div>
+          <div class="hour-row"><span class="hour-day">Martes</span><span class="hour-time">10:30 — 20:00</span></div>
+          <div class="hour-row"><span class="hour-day">Miércoles</span><span class="hour-time">10:30 — 20:00</span></div>
+          <div class="hour-row"><span class="hour-day">Jueves</span><span class="hour-time">10:30 — 20:00</span></div>
+          <div class="hour-row"><span class="hour-day">Viernes</span><span class="hour-time">10:30 — 20:00</span></div>
+          <div class="hour-row"><span class="hour-day">Sábado</span><span class="hour-time">10:30 — 20:00</span></div>
+          <div class="hour-row"><span class="hour-day">Domingo y Lunes</span><span class="hour-closed">Cerrado</span></div>
+        </div>
+      </div>
+      <div class="ubi-map rv-r rv-d3">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3283.2!2d-58.4372!3d-34.5972!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca9d1b5a5b0f%3A0x0!2sBillinghurst+1265%2C+Buenos+Aires!5e0!3m2!1ses!2sar!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="ubi-map-overlay"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<a href="https://wa.me/5491173660031" class="wa-float" target="_blank">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<footer>
+  <div class="ft-top">
+    <a href="#hero"><img src="logoBlanco.png" alt="Katana Barber" class="ft-logo"/></a>
+    <div class="ft-links">
+      <a href="#servicios">Servicios</a>
+      <a href="#barberos">Equipo</a>
+      <a href="#trabajos">Galería</a>
+      <a href="#reserva">Reservar</a>
+      <a href="#ubicacion">Ubicación</a>
+    </div>
+    <div class="ft-social">
+      <a href="https://instagram.com/katana_barber_" target="_blank" class="ft-social-link" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r=".5" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="https://wa.me/5491173660031" target="_blank" class="ft-social-link" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      </a>
+      <a href="https://www.facebook.com/p/Katana-Barber-Shop-100093000054906/" target="_blank" class="ft-social-link" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.41c0-3.025 1.792-4.697 4.533-4.697 1.312 0 2.686.235 2.686.235v2.97h-1.514c-1.491 0-1.956.93-1.956 1.886v2.269h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg>
+      </a>
+      <a href="https://www.tiktok.com/@katana.barber2" target="_blank" class="ft-social-link" aria-label="TikTok">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.17 8.17 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>
+      </a>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <span class="ft-copy">Katana Web By <a href="https://tukicode.vercel.app/" target="_blank" class="ft-tuki"><span>Tuki</span><span class="ft-tuki-code">Code</span></a></span>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
